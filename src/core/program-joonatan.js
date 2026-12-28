@@ -14,7 +14,7 @@
 
 export const PROGRAM_ID = "joonatan";
 export const CLIENT_NAME = "Joonatan";
-export const APP_VERSION = "5.11.3-beta1";
+export const APP_VERSION = "5.12.0-beta1";
 
 export const SLOTS = ["strength"];
 
